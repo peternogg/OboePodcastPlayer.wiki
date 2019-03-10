@@ -4,3 +4,8 @@
 * Smarter database storage, or using a real ORM sort of thing
 * Fixing memory leaks, esp. in Podcast/PodcastItem
 * Smarter user interactions (auto-downloading, streaming(?), etc)
+* Startup/teardown code (set up database, make local database, etc)
+    - Make sure the OboePodcastPlayer directory exists in .local/share
+    - Move database to that directory and all disk data there
+    - Give option to delete all local data
+* Move database code out to a thread to background it
